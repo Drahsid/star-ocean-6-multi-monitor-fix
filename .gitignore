@@ -1,0 +1,29 @@
+# Ignore the Steam game install by default.
+*
+
+# Track repository metadata and source.
+!.gitignore
+!README.md
+!LICENSE
+!so6_one_display_shim/
+!so6_one_display_shim/CMakeLists.txt
+!so6_one_display_shim/*.h
+!so6_one_display_shim/*.cpp
+
+# Ignore generated build and runtime artifacts.
+so6_one_display_shim/build/
+*.dll
+*.exe
+*.lib
+*.pdb
+*.obj
+*.ilk
+*.exp
+*.dmp
+*.zip
+*.log
+SO6.crash/
+SO6.crash.*
+dxdiag.txt
+steam_appid.txt
+Install_ShaderCache.vdf
